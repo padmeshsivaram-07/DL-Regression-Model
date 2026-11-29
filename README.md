@@ -39,11 +39,10 @@ Plot the original dataset along with the learned linear model.
 Use the trained model to predict  for a new input value .
 
 ## PROGRAM
-
+```
 ### Name:Padmesh Sivaram R
 
 ### Register Number:212225240103
-```
 
 import torch
 import torch.nn as nn
