@@ -44,7 +44,6 @@ Use the trained model to predict  for a new input value .
 
 ### Register Number:212225240103
 
-```
 import torch
 import torch.nn as nn
 import torch.optim as optim
@@ -181,7 +180,6 @@ print("Predicted Output :", prediction.item())
 print("\nLearned Weight :", model.linear.weight.item())
 print("Learned Bias   :", model.linear.bias.item())
 
-```
 
 ### Dataset Information
 <img width="506" height="362" alt="image" src="https://github.com/user-attachments/assets/8c581f97-f382-47f1-bd86-c741de247f8c" />
