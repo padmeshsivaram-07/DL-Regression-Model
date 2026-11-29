@@ -43,6 +43,7 @@ Use the trained model to predict  for a new input value .
 ### Name:Padmesh Sivaram R
 
 ### Register Number:212225240103
+```
 
 import torch
 import torch.nn as nn
@@ -179,17 +180,20 @@ print("Predicted Output :", prediction.item())
 
 print("\nLearned Weight :", model.linear.weight.item())
 print("Learned Bias   :", model.linear.bias.item())
-
+```
 
 ### Dataset Information
 <img width="506" height="362" alt="image" src="https://github.com/user-attachments/assets/8c581f97-f382-47f1-bd86-c741de247f8c" />
 
 
 ### OUTPUT
+
 Training Loss Vs Iteration Plot
+
 <img width="512" height="365" alt="image" src="https://github.com/user-attachments/assets/ebf42771-cc71-4e28-8739-ce9744c3672a" />
 
 Best Fit line plot
+
 <img width="506" height="365" alt="image" src="https://github.com/user-attachments/assets/11d86cc6-2496-4470-9233-59c69eaa3a86" />
 
 
